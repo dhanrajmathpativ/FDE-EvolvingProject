@@ -12,11 +12,14 @@ Increments covered: **1.2** pain-point log (input), **1.3** interviews and syste
 | Marker | Meaning | What to do with it |
 |--------|---------|--------------------|
 | **S** | Said by the stakeholder | Verify against data before relying on it |
-| **M** | Measured by us from data | Can be used as a baseline |
-| **A** | Assumed by us | Test it; name who can confirm it |
+| **M** | Measured by me from data | Can be used as a baseline |
+| **A** | Assumed by me | Test it; name who can confirm it |
 
 No number is **M** yet. Everything below was said or assumed in the interviews. The baseline check
 on the ticket data (Day 3 preparation) is what turns **S** into **M**.
+
+All three interviews were run by one FDE working solo, who covered every role's lens
+(Client Lead, Solution Architect, AI Builder, Platform and DevOps, Trust and Eval) and took the notes.
 
 Each interview follows the arc: **Open → Walk the case → Quantify → Constraints → Success and close**.
 
@@ -28,13 +31,12 @@ Each interview follows the arc: **Open → Walk the case → Quantify → Constr
 |---|---|
 | Interviewee | Rohan Kapoor (synthetic), Head of Settlement Operations |
 | Expected stance | Champion; wants "full automation" |
-| Lead interviewers | Team 1 (Client Lead + Trust and Eval) |
-| Note-taker | Team 2 AI Builder |
+| Interviewer and note-taker | FDE (solo; covering all five roles) |
 | Date / length | 2026-12-29, 15 min |
 
 ### Open
 - Purpose given: understand how breaks are handled today and what success means. No solution discussed.
-- He opened with the goal before we asked: "I want the desk to stop drowning."
+- He opened with the goal before I asked: "I want the desk to stop drowning."
 
 ### Walk the case: the last break he remembers
 - A **SSI mismatch** on a large institutional client trade last week. The counterparty had changed
@@ -61,7 +63,7 @@ Each interview follows the arc: **Open → Walk the case → Quantify → Constr
 - "No new risk. If this creates one incident with a regulator, it's dead."
 - He assumes compliance will accept automation "if it's accurate enough". This has not been
   checked with compliance (A).
-- He did not know which systems have APIs. He referred us to the ops lead and the Settlement Core owner.
+- He did not know which systems have APIs. He referred me to the ops lead and the Settlement Core owner.
 
 ### Unpacking "full automation"
 - FDE: *What would full automation look like on a normal Tuesday?*
@@ -107,8 +109,8 @@ Each interview follows the arc: **Open → Walk the case → Quantify → Constr
 ### Playback (three sentences)
 > Your desk handles about 1,200 breaks a day at around 22 minutes each, and fails cost you money
 > and client trust. Success for you is fewer fails and a lower cost per break, with analysts
-> spending their time on the hard cases, and no new regulatory risk. We still need to find out
-> how many breaks count as routine, and we will check that with your team lead and the ticket data.
+> spending their time on the hard cases, and no new regulatory risk. I still need to find out
+> how many breaks count as routine, and I will check that with your team lead and the ticket data.
 
 He confirmed: "Yes, that's it. And the 'no new risk' part is not negotiable."
 
@@ -120,13 +122,12 @@ He confirmed: "Yes, that's it. And the 'no new risk' part is not negotiable."
 |---|---|
 | Interviewee | Meera Iyer (synthetic), Settlement Ops Team Lead (shift A) |
 | Expected stance | Cautious about adoption |
-| Lead interviewers | Team 2 (Client Lead + AI Builder) |
-| Note-taker | Team 3 Solution Architect |
+| Interviewer and note-taker | FDE (solo; covering all five roles) |
 | Date / length | 2026-12-29, 15 min |
 
 ### Open
-- Purpose and time given. She asked straight away: "Is this about cutting headcount?" We said the
-  purpose is to understand the work. Headcount is not ours to decide, and we noted her concern.
+- Purpose and time given. She asked straight away: "Is this about cutting headcount?" I said the
+  purpose is to understand the work. Headcount is not mine to decide, and I noted her concern.
 
 ### Walk the case: the last break she chased, step by step
 1. A **price/quantity mismatch** appeared in the morning exception queue. The confirmation PDF showed
@@ -215,12 +216,11 @@ She corrected one point: "Allocation is half and half. Don't put all of it in ro
 |---|---|
 | Interviewee | Farah Siddiqui (synthetic), Compliance Officer, Operations Control |
 | Expected stance | Gatekeeper |
-| Lead interviewers | Team 3 (Client Lead + Trust and Eval) |
-| Note-taker | Team 1 Platform and DevOps |
+| Interviewer and note-taker | FDE (solo; covering all five roles) |
 | Date / length | 2026-12-29, 15 min |
 
 ### Open
-- Purpose and time given. She asked for the notes to be shared with her afterwards. We agreed.
+- Purpose and time given. She asked for the notes to be shared with her afterwards. I agreed.
 
 ### Walk the case: the last compliance-relevant break
 - Eight months ago an analyst sent a counterparty **corrected settlement instructions with the wrong account
